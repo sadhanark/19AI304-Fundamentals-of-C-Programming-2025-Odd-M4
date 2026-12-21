@@ -4,7 +4,7 @@
 ## 8. Implementation of passing parameters.
 # Ex.No:16
   Implement a C program to read a date in the format DD/MM/YYYY and determine whether the entered date is valid. The program should check the correctness of the day, month, and year, including leap year calculations for February.
-# Date : 
+# Date : 14-10-2026
 # Aim:
  To implement a C program that validates a user-entered date using a function without parameters and without return value, ensuring the correctness of day, month, year, and leap year conditions.
 # Algorithm:
@@ -40,8 +40,10 @@
   Otherwise, display **"Date is invalid."**
 ### Step 14: 
   Stop
-# Program:
-# Output:
+# Program:<img width="1147" height="717" alt="image" src="https://github.com/user-attachments/assets/406bcad1-256f-4f1e-9bc0-02e2167ef9e0" />
+
+# Output:<img width="1917" height="777" alt="image" src="https://github.com/user-attachments/assets/33efd15a-7109-42b7-a178-828b2b914a00" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -50,7 +52,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-4- Module 4 - FoC
 # Ex.No:17
   Develop a C program to read two numbers from the user and determine the maximum and minimum values. Use user-defined functions with arguments and return values—one function to find the maximum (max()) and another to find the minimum (min()).
-# Date : 
+# Date : 14-10-2026
 # Aim:
  To develop a C program that uses functions with parameters and return values to compute and display the maximum and minimum of two user-entered numbers.
 # Algorithm:
@@ -88,8 +90,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the returned maximum and minimum values.
 ### Step 13: 
   Stop
-# Program:
-# Output:
+# Program:<img width="1167" height="736" alt="image" src="https://github.com/user-attachments/assets/c525261c-596f-44cd-9eea-bacf45c86cfb" />
+
+# Output:<img width="1917" height="772" alt="image" src="https://github.com/user-attachments/assets/52ea47b8-397f-49f8-b4eb-2b9dc1660a8d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -98,7 +102,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-4- Module 4 - FoC
 # Ex.No:18
   Develop a C program to convert temperatures between Celsius and Fahrenheit: Convert Celsius to Fahrenheit using a function that returns the converted value. Convert Fahrenheit to Celsius using another function that returns the converted value. Display the results in the main() function.
-# Date : 
+# Date : 14-10-2026
 # Aim:
  To develop a C program that converts temperatures between Celsius and Fahrenheit using functions with return values.
 # Algorithm:
@@ -136,8 +140,10 @@ Thus, the program was implemented and executed successfully, and the required ou
  Print the returned Celsius value in `main()`.
 ### Step 11: 
  Stop
-# Program:
-# Output:
+# Program:<img width="1156" height="717" alt="image" src="https://github.com/user-attachments/assets/8fc2dc24-bec8-4de6-a62f-04a81ec2a091" />
+
+# Output:<img width="1917" height="612" alt="image" src="https://github.com/user-attachments/assets/4a2bf07d-0df3-4061-9a93-948dcaad483a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -146,7 +152,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-4- Module 4 - FoC
 # Ex.No:19
   Build a C program to print the elements of a given 4×4 matrix in spiral order starting from the top-left element and moving clockwise,using a user-defined parameterized function without return spiralPrint().
-# Date : 
+# Date : 14-10-2026
 # Aim:
  To build a C program to display the elements of a 2D array in spiral form, traversing the outer elements first and then moving inward in a clockwise direction, using a user-defined parameterized function without return spiralPrint().
 # Algorithm:
@@ -184,8 +190,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Call `spiralPrint(R, C, a)` to print the elements in spiral order.
 ### Step 7: 
   Stop
-# Program:
-# Output:
+# Program:<img width="1102" height="762" alt="image" src="https://github.com/user-attachments/assets/37946a47-29c1-4387-aad6-d8d1a0fd156c" />
+<img width="1067" height="492" alt="image" src="https://github.com/user-attachments/assets/791b7ed5-a96e-403a-8306-c8616053d2d7" />
+
+# Output:<img width="1767" height="817" alt="image" src="https://github.com/user-attachments/assets/82a92f0b-e9ce-4bff-b34e-29477832ea17" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -194,7 +203,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-4- Module 4 - FoC
 # Ex.No:20
   Build a C program to convert a string such that the first and last characters, as well as the characters before and after each space, are converted to uppercase. Implement this using a user-defined parameterized function without return.
-# Date : 
+# Date : 14-10-2026
 # Aim:
 To build a C program to convert a string as described above, using a user-defined parameterized function without return convertFirstCLastC(char str[]).
 # Algorithm:
@@ -219,8 +228,10 @@ To build a C program to convert a string as described above, using a user-define
  - Print the modified string.
 ### Step 6: 
  Stop
-# Program:
-# Output:
+# Program:<img width="1101" height="675" alt="image" src="https://github.com/user-attachments/assets/37b768b5-8703-41ba-8137-b8acab654b29" />
+
+# Output:<img width="1917" height="697" alt="image" src="https://github.com/user-attachments/assets/8b3db2d0-8c16-42bf-bd69-70219ac76380" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
